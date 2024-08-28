@@ -33,9 +33,9 @@ You probably don't want to delete your Google account, but you can delete Octi's
 * Go to `Manage apps`
 * Look for `Octi: ...`
 
-## J-Server
+## K-Server
 
-An external [open-source](https://github.com/jakob-moeller-cloud/octi-sync-server) server by [@jakmoe](https://github.com/jakmoe).
+An external [open-source](https://github.com/d4rken/octi-sync-server-kotlin) server by [@d4rken](https://github.com/d4rken).
 
 A good choice if you don't want to use Google Drive, or don't want to log some devices into the same Google account.
 
@@ -52,12 +52,12 @@ Just click `Create account` and a random account name + password is generated an
 ### Linking devices
 
 * On the first device that is already logged in:
-  * Go to your sync services, click on the J-Server account that you want to share and click `Link new device`.
+  * Go to your sync services, click on the K-Server account that you want to share and click `Link new device`.
   * You will see a new screen with a long block of text.
   * Exchange the text directly or use the option to display it as QR-Code-
   * **Keep this text secret**! It contains your encryption key.
 * On the second device that you want to link:
-  * Go to sync services, click `J-Server` and select `Link to existing account`-
+  * Go to sync services, click `K-Server` and select `Link to existing account`-
   * Now copy&paste the text block from your first device or scan it's QR-Code.
 
 Linking a new device to an existing account requires two things: The encryption key and an "invite".
