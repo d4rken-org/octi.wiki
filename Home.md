@@ -12,4 +12,4 @@ When an information module publishes new data (e.g. because the battery status c
 
 Other devices using the same sync will download that data, forward it to the corresponding module, which then decodes the data and finally allows it to be displayed.
 
-
+Got questions? Check the [FAQ](https://github.com/d4rken-org/octi/wiki/FAQ).
